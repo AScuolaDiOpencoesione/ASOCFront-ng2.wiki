@@ -20,5 +20,5 @@ Il report viene compilato dai team scuola in base ai criteri di compilazione def
 * Elemento geografico
 * Galleria
 * OEmbed
-* Campi "speciali" tipo <domanda> <risposta>
-
+* Campi "speciali" tipo \<domanda\> \<risposta\>
+Dopo la compilazione l'utente deve poter scegliere se finalizzare la compilazione e inviare i dati o salvarli in bozza e poterli riprendere in seguito. Nel caso l'utente scelga di finalizzarli ed inviarli, non deve più poterli modificare, deve ricevere una mail di conferma dell'invio e il team di gestione del progetto deve ricevere una mail di notifica dell'invio di un nuovo report.
