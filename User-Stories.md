@@ -5,6 +5,8 @@ I tipi di utente di ASOC sono
 * Team Scuola
  * Compila il proprio profilo team
  * Compila i singoli Report di lezione
+ * Salva il report compilato in bozza
+ * Finalizza il report compilato 
  * Effettua il login su forum e Monithon
 * Docente
  * Compila il proprio profilo docente
